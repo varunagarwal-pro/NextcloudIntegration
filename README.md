@@ -39,3 +39,8 @@ After saving the configuration click on **Backup Now** button and verify if the 
 
 ### License
 This repository has been released under the [MIT License](LICENSE).
+
+## Developers & Co-Developers
+
+- **Developer:** Varun Agarwal ([@varunagarwal-pro](https://github.com/varunagarwal-pro))
+- **Co-Developers:** Gemini, Claude, GitHub Copilot
